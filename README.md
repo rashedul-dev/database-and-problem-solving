@@ -15,6 +15,7 @@ DATABASE AND PROBLEM SOLVING/
 ## 📚 Contents
 
 ### Problem Solving (10 TypeScript Solutions)
+
 All 10 programming problems solved using TypeScript:
 
 1. **Array Filtering and Mapping** - Filter and map array of people
@@ -31,6 +32,7 @@ All 10 programming problems solved using TypeScript:
 ## 🚀 Getting Started
 
 ### Prerequisites
+
 - Node.js (v14 or higher)
 - npm or yarn
 - TypeScript
@@ -38,12 +40,14 @@ All 10 programming problems solved using TypeScript:
 ### Installation
 
 1. Clone the repository:
+
 ```bash
-git clone <repository-url>
+git clone https://github.com/rashedul-dev/database-and-problem-solving
 cd "DATABASE AND PROBLEM SOLVING"
 ```
 
 2. Install dependencies:
+
 ```bash
 npm install
 ```
@@ -51,11 +55,13 @@ npm install
 ### Running the Solutions
 
 **Using ts-node (Recommended):**
+
 ```bash
 npx ts-node solutions.ts
 ```
 
 **Or compile and run:**
+
 ```bash
 tsc solutions.ts
 node solutions.js
@@ -75,11 +81,10 @@ node solutions.js
 - ✅ Functional programming approaches
 - ✅ Real-world applicable solutions
 
-
-
 ## 📖 Learning Outcomes
 
 Through this task, I've demonstrated understanding of:
+
 - Database fundamentals (SQL and NoSQL)
 - ORM tools (Prisma and Mongoose)
 - TypeScript type system
@@ -92,4 +97,5 @@ Through this task, I've demonstrated understanding of:
 This project is created for educational purposes as part of a programming task.
 
 ---
+
 **Note:** This task demonstrates my understanding of both database concepts and practical programming problem-solving skills.
